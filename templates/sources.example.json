@@ -1,0 +1,14 @@
+[
+  { "header": "0. How to use this document (CSPA field mapping)", "links": ["— (methodology / structure)"] },
+  { "header": "1. Executive summary (customer snapshot)", "links": ["https://example.com/acme/company", "https://example.com/acme/about"] },
+  { "header": "1.1 Company snapshot", "links": ["https://example.com/acme/company", "https://example.com/acme/about"] },
+  { "header": "2. Section 1.2 — Financial Analysis", "links": ["https://example.com/acme/financials"] },
+  { "header": "2.1 Recent 5-year revenue status", "links": ["https://example.com/acme/financials"] },
+  { "header": "2.2 Main strategic direction — CXO statements", "links": ["https://example.com/interview/ceo-2026"] },
+  { "header": "3. Section 1.3 — Strategy Analysis (Huawei Cloud)", "links": ["Analysis synthesis + Huawei Cloud portfolio (internal)"] },
+  { "header": "3.1 Strategic intent → Huawei Cloud opportunity map", "links": ["https://example.com/acme/technology"] },
+  { "header": "4. Section 1.4 — Individual Analysis", "links": ["https://example.com/acme/technology", "https://example.com/interview/ceo-2026"] },
+  { "header": "4.1 IT Strategy", "links": ["https://example.com/acme/technology"] },
+  { "header": "4.2 AI Strategy", "links": ["https://example.com/interview/ceo-2026"] },
+  { "header": "4.3 Data caveats & open items", "links": ["https://example.com/acme/financials"] }
+]

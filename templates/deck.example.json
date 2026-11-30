@@ -1,0 +1,95 @@
+{
+  "company": "ACME",
+  "brand": "HUAWEI CLOUD · LATAM",
+  "title": "CSPA Detail Pack",
+  "subtitle": "Customer Business · Financial · Strategy · IT & AI Analysis",
+  "date": "19 Nov 2026",
+  "closing": {
+    "title": "ACME × Huawei Cloud",
+    "subtitle": "Where ACME is going, and where Huawei Cloud fits",
+    "line": "AI compute · media/CDN · data platforms · sovereign cloud · channel partnership",
+    "note": "Companion artefacts: ACME_CSPA_Details.md · .pdf"
+  },
+  "slides": [
+    {
+      "type": "kpi",
+      "kicker": "EXECUTIVE SUMMARY",
+      "title": "ACME at a glance",
+      "items": [
+        { "value": "~12M", "label": "active users", "color": "C8102E" },
+        { "value": "~3,000", "label": "employees", "color": "111111" },
+        { "value": "R$2.0bn", "label": "FY25 revenue", "color": "C8102E" },
+        { "value": "1.8M", "label": "paid subscribers", "color": "111111" }
+      ],
+      "itemsText": [
+        "Why it matters: AI-first, asset-light, multi-platform — demand for AI compute, data platforms, media/CDN and sovereign cloud.",
+        "Biggest caveat: an incumbent hyperscaler is entrenched; the winning angle is multi-cloud + second source, not rip-and-replace."
+      ]
+    },
+    {
+      "type": "bullets",
+      "kicker": "1.1  CUSTOMER BUSINESS OVERVIEW",
+      "title": "Industry insights",
+      "items": [
+        "Digital advertising growing double digits; video and retail media lead.",
+        "AI adoption mainstream; governance (LGPD) and local regions matter.",
+        "Streaming and EdTech scale create durable media-processing and storage demand."
+      ]
+    },
+    {
+      "type": "table",
+      "kicker": "1.2  FINANCIAL ANALYSIS",
+      "title": "Recent 5-year revenue",
+      "headers": ["FY", "Net revenue", "Net income", "Note"],
+      "rows": [
+        ["2021", "R$ 1.2 bn", "R$ 120 m", "Baseline"],
+        ["2022", "R$ 1.4 bn", "R$ 150 m", "+17%"],
+        ["2023", "R$ 1.6 bn", "R$ 170 m", "Perimeter stable"],
+        ["2024", "R$ 1.8 bn", "R$ 190 m", "+12%"],
+        ["2025", "R$ 2.0 bn", "R$ 210 m", "+11%"]
+      ],
+      "colW": [0.9, 1.7, 1.6, 8.0],
+      "note": "Private company: best-available extraction; validate vs audited statements."
+    },
+    {
+      "type": "quotes",
+      "kicker": "1.2  FINANCIAL ANALYSIS",
+      "title": "Main strategic direction — from CXO speeches",
+      "items": [
+        { "text": "We are an AI-first company; compute is now our biggest lever.", "who": "CEO, ACME", "where": "Example Daily, 2026" },
+        { "text": "We distribute content wherever the audience is.", "who": "CEO, ACME", "where": "Industry panel, 2025" }
+      ],
+      "synthesis": "Synthesis: AI-first, multi-platform, asset-light strategy — compute and data platform demand."
+    },
+    {
+      "type": "cards",
+      "kicker": "1.3  STRATEGY ANALYSIS",
+      "title": "Strategic intent → Huawei Cloud opportunity",
+      "cards": [
+        { "title": "AI compute", "body": "ModelArts + Ascend as a cost-effective second AI source.", "color": "C8102E" },
+        { "title": "Media / CDN", "body": "São Paulo region + CDN + OBS for portal and video.", "color": "111111" },
+        { "title": "Data platform", "body": "DataArts + GaussDB for Customer 360 and ad-tech.", "color": "C8102E" }
+      ]
+    },
+    {
+      "type": "callout",
+      "kicker": "1.4  INDIVIDUAL ANALYSIS",
+      "title": "IT & AI strategy — next steps",
+      "items": [
+        "IT: cloud-first, multi-cloud, asset-light after data-center exits.",
+        "AI: 'AI as infrastructure', human-in-the-loop, governance first.",
+        "Decision-maker map: CEO (economic buyer), CTO (technical), data/AI leads (PoC)."
+      ],
+      "calloutTitle": "Suggested first move:",
+      "text": "a paid PoC on one AI inference workload + a CDN/media TCO benchmark — narrow, measurable, low-commitment."
+    }
+  ],
+  "sources": [
+    { "header": "Executive summary — ACME at a glance", "links": ["https://example.com/acme/company", "https://example.com/acme/about"] },
+    { "header": "1.1 Industry insights", "links": ["https://example.com/market/digital-ad-2025"] },
+    { "header": "1.2 Recent 5-year revenue", "links": ["https://example.com/acme/financials"] },
+    { "header": "1.2 Main strategic direction — CXO speeches", "links": ["https://example.com/interview/ceo-2026"] },
+    { "header": "1.3 Strategic intent → opportunity", "links": ["Analysis synthesis + Huawei Cloud portfolio (internal)"] },
+    { "header": "1.4 IT & AI strategy — next steps", "links": ["https://example.com/acme/technology"] }
+  ]
+}
